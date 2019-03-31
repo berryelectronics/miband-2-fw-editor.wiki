@@ -1,6 +1,6 @@
-### Firmware Type: Mili_pro_i
+## Firmware Type: Mili_pro_i
 
-#### Additional Icons and Animations
+### Additional Icons and Animations
 
 | Image | Name | 1.0.1.49 | 1.0.1.52 |
 | ------------- | ------------- | ------------- | ------------- |
@@ -149,7 +149,7 @@
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/App_notification_icons/Message%20with%20Star.png) | **Message with Star** | X | X |
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/App_notification_icons/YouTube.png) | **YouTube** | X | X |
 
-#### Huge Numbers
+### Huge Numbers
 
 | Image | Name | 1.0.1.49 | 1.0.1.52 |
 | ------------- | ------------- |------------- |------------- |
@@ -181,7 +181,7 @@
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/Medium_sized_numbers/8.png) | **8** | ✓ | ✓ |
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/Medium_sized_numbers/9.png) | **9** | ✓ | ✓ |
 
-#### Small date Font
+### Small date Font
 
 | Image | Name | 1.0.1.49 | 1.0.1.52 |
 | ------------- | ------------- |------------- |------------- |
