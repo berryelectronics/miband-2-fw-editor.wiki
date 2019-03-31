@@ -112,7 +112,7 @@
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/Additional_Icons_and_Animations/Pairing%20Frame%206.png) | **Pairing Frame 6** | ✓ | ✓ |
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/Additional_Icons_and_Animations/Pairing%20Frame%207.png) | **Pairing Frame 7** | ✓ | ✓ |
 
-#### App Notification Icons
+### App Notification Icons
 
 | Image | Name | 1.0.1.49 | 1.0.1.52 |
 | ------------- | ------------- | ------------- | ------------- |
@@ -166,7 +166,7 @@
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/Huge_Numbers/colon.png) | **:** | ✓ | ✓ |
 | ![](https://github.com/berryelectronics/miband-2-fw-editor/blob/master/Icons_Images/Huge_Numbers/dash.png) | **-** | ✓ | ✓ |
 
-#### Medium sized Numbers
+### Medium sized Numbers
 
 | Image | Name | 1.0.1.49 | 1.0.1.52 |
 | ------------- | ------------- |------------- |------------- |
