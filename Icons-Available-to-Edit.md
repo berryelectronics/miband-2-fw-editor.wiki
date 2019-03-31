@@ -1,4 +1,4 @@
-#Icons Available to Edit
+# Icons Available to Edit
 
 [Icons in Firmware "Mili_pro"](https://github.com/berryelectronics/miband-2-fw-editor/wiki/Icons-in-Mili_pro)
 
